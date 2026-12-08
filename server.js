@@ -11,7 +11,7 @@ const crypto = require('crypto');
 
 const PORT = process.env.PORT || 3005;
 const ROOT_DIR = __dirname;
-const PUBLIC_STORE_URL = "https://milex-popcorn-maker-sa.vercel.app";
+const PUBLIC_STORE_URL = "https://retro-cinema-popcorn-sa.vercel.app";
 
 // Carregar variáveis de ambiente do .env
 function loadEnv() {
